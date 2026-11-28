@@ -53,7 +53,7 @@
 
 | 型式・コードネーム | 世代・元プロジェクト | 主要特徴 | 確認済みの段階 | 未確認部分 |
 | --- | --- | --- | --- | --- |
-| **[パドル（NNI-S01 PADDLE）](../designs/nni-s01-paddle/README.md)** | 初代（`bath-toy-boat` v4） | `148.0 × 82.0 mm`、水密スタンドパイプ（`Z=17.0 mm`）、4本舵輪＋4枚羽根パドル水車、浸水限界 `Z=17.5 mm` | CAD・静水力学・自由表面 LBM・FEA・A1 mini スライス／`PASS_FILE_ONLY` 済み | 実機印刷、実物回転、実物浮力、子ども使用可否 |
+| **[パドル（NNI-S01 PADDLE）](../designs/nni-s01-paddle/README.md)** | 初代（`bath-toy-boat` v4） | `148.0 × 82.0 mm`、水密スタンドパイプ（`Z=17.0 mm`）、4本舵輪＋4枚羽根パドル水車、浸水限界 `Z=17.5 mm` | CAD・静水力学・自由表面 LBM・FEA・`PASS_FILE_ONLY`・**実機印刷完了＆お風呂浮遊写真確認済み** | PIP 長期回転動作、耐久性、子ども使用可否 |
 | **[バンガード（NNI-S02 VANGUARD）](../designs/nni-s02-vanguard/README.md)**<br>*(船底刻印：`HRX-02 AQUA-VANGUARD`)* | 第2世代（`bath-toy-boat-mk2`） | `163.5 × 87.6 mm`、V字フレア船体・ステルスブリッジ、6本レーダー＋6枚羽根ハイドロタービン、浸水限界 `Z=18.5 mm`、`65°` まで正の復原力 | CAD・GZ復原力・自由表面 LBM・FEA・微視的 PIP G-code 監査・`PASS_FILE_ONLY` 済み。2026-11-25 に A1 mini へパターン B 印刷開始（`PREPARE`）まで確認済み | 印刷完了後の実物写真、外観品質、PIP 回転動作、実物浮力、子ども使用可否 |
 
 ### 従来の船舶ベンチマーク・試作系（FreeCAD / 外部基準モデル）

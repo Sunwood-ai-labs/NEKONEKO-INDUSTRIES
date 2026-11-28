@@ -75,13 +75,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 20352,
-      "sha256": "e5038472f8646f4df2283d76f2663d0f633cb9398ca1367e30b64c7e4006731b"
+      "bytes": 20524,
+      "sha256": "d422109a39da4030cacaaaca93fac46efdb5fbd231cabaf4aca467f47f845048"
     },
     {
       "path": "designs/nni-s01-paddle/README.md",
-      "bytes": 1167,
-      "sha256": "e4c7360a51292c60e4475ac864a5a4a6a745a718c54917bc464e65de9ff5742a"
+      "bytes": 1269,
+      "sha256": "415bc38f7e580dc4606384b36828f8327fcbe293f4f78be2229e7063dbff23ea"
     },
     {
       "path": "designs/nni-s01-paddle/identity.json",
@@ -90,8 +90,8 @@
     },
     {
       "path": "designs/nni-s01-paddle/r00/README.md",
-      "bytes": 8153,
-      "sha256": "268ed1ab1ab2f20241eea6011d8b3622a65ff0fec21226372b72f8237a775daf"
+      "bytes": 9003,
+      "sha256": "72b96e86d3a5aee60d3152c30821592455632f38d4be14380d9d1326ed4efd7a"
     },
     {
       "path": "designs/nni-s01-paddle/r00/cad/bath_boat.sc",
@@ -167,6 +167,11 @@
       "path": "designs/nni-s01-paddle/r00/evidence/iso.png",
       "bytes": 767758,
       "sha256": "a10a45f0bc7140fc26295c2535f3e6b260c279bb7600596486c6c275b7fc0fb2"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/evidence/real_bath_floating_01.jpg",
+      "bytes": 120186,
+      "sha256": "9c5480e41524abe20e357aa878b89afc64f180f334e1224ca925562fef5c5521"
     },
     {
       "path": "designs/nni-s01-paddle/r00/evidence/rear_iso.png",
@@ -279,9 +284,14 @@
       "sha256": "8eb2b03d7c0f01674492e93bc166d3690a2ab18dae07d8274ce0ca37eccdd94f"
     },
     {
+      "path": "designs/nni-s01-paddle/r00/makerworld/README.md",
+      "bytes": 6020,
+      "sha256": "b80bb36f5a893fc60d5cb9e858a443ae822da51e21115598912ee229c8b8ceea"
+    },
+    {
       "path": "designs/nni-s01-paddle/r00/manifest.csv",
-      "bytes": 5108,
-      "sha256": "7ae5d0fd3a721cca067a189c4e52e21ec168640b390fa790724730967029d37d"
+      "bytes": 5316,
+      "sha256": "b67c4ae8ec71450e82057052950132e0805e5cd0bf855ae599e7be4a38e01f44"
     },
     {
       "path": "designs/nni-s01-paddle/r00/print/bath_boat_a1mini_zband.gcode.3mf",
@@ -2250,8 +2260,8 @@
     },
     {
       "path": "docs/shipbuilding-division.md",
-      "bytes": 7400,
-      "sha256": "29e0010ef05d56121e597551ec96e5304ec62dab3f821cc8322a5d9c094d013d"
+      "bytes": 7423,
+      "sha256": "24868d0068cca65c9568a6d61574a905135d55daa767ff9af642d4e358d8740c"
     },
     {
       "path": "docs/バスの版一覧.md",

@@ -18,6 +18,12 @@
 | PIP 回転機構 | 前方4本スポーク舵輪（`Periscope_Spinner`）＋後方4枚羽根パドル水車（`Water_Wheel`） | 45°砂時計型軸受＋均一隙間 `0.424264 mm` により、サポートなしで上下抜け止めと非溶着を両立 | [iso.png](evidence/iso.png) |
 | 造形・色替え | サポート無効・壁 3 周・Gyroid 20%・Z層4色切替（交換 4 回・廃材約 `4 g`） | 従来のパーツ別 4 色（交換 415 回）から廃材と時間を大幅削減しつつ水密性を確保 | [slicer_pattern4_recipe.json](print/slicer_pattern4_recipe.json) |
 
+## 実物写真（お風呂での浮遊確認）
+
+2026-11-28 に利用者から実機造形品のお風呂浮遊写真を受領。赤船体・白船首リム・濃緑屋根＆舵輪・白/緑/白煙突・後方 4 枚羽根パドル水車の造形完了と、船内に浸水せず安定して浮いている状態を確認した。
+
+![パドル r00 実機造形品のお風呂浮遊写真](evidence/real_bath_floating_01.jpg)
+
 ## CAD レンダリング＆6断面レビュー
 
 ※以下は SolidCraft による CAD レンダリングおよび断面監査画像であり、実機造形写真ではありません。
@@ -73,6 +79,8 @@
 - **CAD・生成スクリプト・パラメータ**: [bath_boat.sc](cad/bath_boat.sc) / [bath_boat.json](source/bath_boat.json) / [slice_a1_mini.py](source/slice_a1_mini.py) / [build_and_print_a1mini.py](source/build_and_print_a1mini.py)
 - **CAE 解析スクリプト**: [verify_hydrostatics.py](source/verify_hydrostatics.py) / [run_float_sim.py](source/run_float_sim.py) / [run_cfd.py](source/run_cfd.py) / [run_fea.py](source/run_fea.py)
 - **書き出し・スライス設定・実 G-code 入り 3MF**: [bath_boat.step](exports/bath_boat.step) / [bath_boat.stl](exports/bath_boat.stl) / [bath_boat_pip.3mf](exports/bath_boat_pip.3mf) / [bath_boat_a1mini_zband.gcode.3mf](print/bath_boat_a1mini_zband.gcode.3mf) / [result.json](print/result.json)
+- **実物写真**: [real_bath_floating_01.jpg](evidence/real_bath_floating_01.jpg)
+- **MakerWorld 公開パック**: [makerworld/README.md](makerworld/README.md)（実物写真・3MF・英語＋日本語説明文・タグ一式）
 - **ファイル一覧と SHA-256**: [manifest.csv](manifest.csv)
 
 ## 確認結果と残った問題
@@ -84,4 +92,5 @@
 - **サポート材ファイル検査（preflight）**: `bath_boat_a1mini_zband.gcode.3mf` は `status: PASS_FILE_ONLY`（`slice_support_used: false`、`positive_support_extrusion_moves: 0`）。[support-preflight.json](evidence/support-preflight.json)
 - **過去の造形トラブルの反映**:
   - [バス v06 のサポート除去 NG（NNI-TR-001）と v10 の窓枠破損](../../../quality/history-review-20261113/bus-cases.md) および [LYNX r05 / ミントの窓垂れ（NNI-TR-006/007）](../../../docs/過去の不具合と再発防止.md) を踏まえ、全オーバーハングを 45° 以下に抑えた完全サポートレス設計とした。
-- **未確認・未実施**: 実機印刷の完了確認、実物の回転動作、実物の水密・浮遊試験、子どもの使用可否はいずれも未確認・未承認。
+- **実機印刷・実物浮遊確認**: 2026-11-28 に実機造形品のお風呂浮遊写真（[real_bath_floating_01.jpg](evidence/real_bath_floating_01.jpg)）を受領し、外観造形と船内乾燥での浮遊を確認。
+- **未確認・未実施**: PIP 2 機構の長期回転動作・落下/破壊耐久性・子どもの使用可否は未確認・未承認。
