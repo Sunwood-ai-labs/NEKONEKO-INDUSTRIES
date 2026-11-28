@@ -71,6 +71,11 @@ Designed by **NEKONEKO INDUSTRIES (Shipbuilding Division)** with code-driven B-r
   - Supports: **OFF (None)**
   - Dimensions: `148.0 × 82.0 × 60.0 mm` (fits Bambu Lab A1 mini `180 mm` bed)
 
+### Open-Source CAD, CAE & Documentation
+- **Repository**: [Sunwood-ai-labs/NEKONEKO-INDUSTRIES](https://github.com/Sunwood-ai-labs/NEKONEKO-INDUSTRIES)
+- **Full Design & CAE Verification Report (NNI-S01 PADDLE r00)**: [designs/nni-s01-paddle/r00/README.md](https://github.com/Sunwood-ai-labs/NEKONEKO-INDUSTRIES/blob/main/designs/nni-s01-paddle/r00/README.md)
+- **Shipbuilding Division Workflow (SolidCraft × FieldCraft)**: [docs/shipbuilding-division.md](https://github.com/Sunwood-ai-labs/NEKONEKO-INDUSTRIES/blob/main/docs/shipbuilding-division.md)
+
 ### Safety Note
 Intended for supervised bath play / hobby display. Check print quality and smooth any rough edges after printing before letting young children handle it.
 

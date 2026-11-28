@@ -285,13 +285,13 @@
     },
     {
       "path": "designs/nni-s01-paddle/r00/makerworld/README.md",
-      "bytes": 6020,
-      "sha256": "b80bb36f5a893fc60d5cb9e858a443ae822da51e21115598912ee229c8b8ceea"
+      "bytes": 6575,
+      "sha256": "6b8e86decc6b826ede1ec5be2a9189dd506ba323c47eef2e7d7a71ac303431d3"
     },
     {
       "path": "designs/nni-s01-paddle/r00/manifest.csv",
       "bytes": 5316,
-      "sha256": "b67c4ae8ec71450e82057052950132e0805e5cd0bf855ae599e7be4a38e01f44"
+      "sha256": "ecb7b409f8418604aa893762d4a8d85c6b673d9eea76d3c222a39922a08d76b1"
     },
     {
       "path": "designs/nni-s01-paddle/r00/print/bath_boat_a1mini_zband.gcode.3mf",
