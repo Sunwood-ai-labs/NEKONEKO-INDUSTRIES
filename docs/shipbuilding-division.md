@@ -28,7 +28,26 @@
 
 ---
 
-## 2. 造船部門モデル一覧
+## 2. ビジュアルハイライト（CAD・CAE シミュレーション・G-code 監査）
+
+※以下は CAD レンダリング・FieldCraft シミュレーション・Bambu Studio 実 G-code 監査画像であり、実機造形写真ではありません。
+
+| 初代：パドル（NNI-S01 PADDLE r00） | 第2世代：バンガード（NNI-S02 VANGUARD r00） |
+| --- | --- |
+| ![パドル r00 CAD レンダ](../designs/nni-s01-paddle/r00/evidence/iso.png) | ![バンガード r00 CAD レンダ](../designs/nni-s02-vanguard/r00/evidence/mk2_iso.png) |
+| 小判型おふろタグボート（水密スタンドパイプ＋4枚羽根パドル水車） | V字フレアおふろレスキュー艇（船底刻印 `HRX-02 AQUA-VANGUARD`＋6枚羽根タービン） |
+
+| 3D VTK 流体・浮力シミュレーション（NNI-S02） | 曳航水槽＆風洞テスト（NNI-S02） |
+| --- | --- |
+| ![3D VTK 流体シミュレーション](../designs/nni-s02-vanguard/r00/evidence/mk2_vtk_fluid_preview.png) | ![曳航水槽＆風洞テスト](../designs/nni-s02-vanguard/r00/evidence/mk2_towing_wind_preview.png) |
+
+| 3D 復原力＆静構造 FEA（NNI-S02） | 微視的 PIP G-code 監査（軸受 6 断面・実吐出幅 0.42 mm） |
+| --- | --- |
+| ![3D 復原力＆FEA](../designs/nni-s02-vanguard/r00/evidence/mk2_vtk_stability_fea_preview.png) | ![微視的 PIP G-code 監査](../designs/nni-s02-vanguard/r00/evidence/mk2_pip_gcode_audit.png) |
+
+---
+
+## 3. 造船部門モデル一覧
 
 ### 独自設計（SolidCraft × FieldCraft / `NNI-S` 系列）
 
@@ -46,6 +65,6 @@
 
 ---
 
-## 3. MakerWorld 等 3D プリントプラットフォーム公開時の確認事項
+## 4. MakerWorld 等 3D プリントプラットフォーム公開時の確認事項
 
 造船部門モデルを MakerWorld 等の外部プラットフォームへ公開する場合は、各機体の `r00/exports/`（`.step` / `.stl` / `.3mf`）と `r00/print/`（A1 mini 用 `.gcode.3mf`）をベースに、**実機で印刷完了した実物写真**を必ず撮影・照合したうえで公開します（CG レンダリング画像のみでのプリントプロファイル公開は不可）。

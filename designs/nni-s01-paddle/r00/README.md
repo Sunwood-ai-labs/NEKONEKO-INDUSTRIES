@@ -18,12 +18,55 @@
 | PIP 回転機構 | 前方4本スポーク舵輪（`Periscope_Spinner`）＋後方4枚羽根パドル水車（`Water_Wheel`） | 45°砂時計型軸受＋均一隙間 `0.424264 mm` により、サポートなしで上下抜け止めと非溶着を両立 | [iso.png](evidence/iso.png) |
 | 造形・色替え | サポート無効・壁 3 周・Gyroid 20%・Z層4色切替（交換 4 回・廃材約 `4 g`） | 従来のパーツ別 4 色（交換 415 回）から廃材と時間を大幅削減しつつ水密性を確保 | [slicer_pattern4_recipe.json](print/slicer_pattern4_recipe.json) |
 
+## CAD レンダリング＆6断面レビュー
+
+※以下は SolidCraft による CAD レンダリングおよび断面監査画像であり、実機造形写真ではありません。
+
+| 前方アイソメ | 後方アイソメ（高床パドル水車） |
+| --- | --- |
+| ![前方アイソメ](evidence/iso.png) | ![後方アイソメ](evidence/rear_iso.png) |
+
+| 上面図 | 側面図 | 正面図 |
+| --- | --- | --- |
+| ![上面図](evidence/top.png) | ![側面図](evidence/front.png) | ![正面図](evidence/right.png) |
+
+| Y=0 中央縦断面（立体） | Y=0 中央縦断面（直交） |
+| --- | --- |
+| ![Y=0 中央縦断面（立体）](evidence/section_y0.png) | ![Y=0 中央縦断面（直交）](evidence/section_y0_front.png) |
+
+| X=12 舵輪スピナー断面 | X=-18 煙突・救命浮き輪断面 | X=-48 パドル水車断面 | Z=16 ジェット流路水平断面 |
+| --- | --- | --- | --- |
+| ![X=12 舵輪スピナー断面](evidence/section_x12_spinner.png) | ![X=-18 煙突断面](evidence/section_x_neg18_chimney.png) | ![X=-48 パドル水車断面](evidence/section_x_neg48_wheel.png) | ![Z=16 ジェット流路水平断面](evidence/section_z16_jet.png) |
+
+## CAE シミュレーション結果（静水力学・FieldCraft 自由表面 LBM / CFD / FEA）
+
+| 3D 浸水フラッドフィル静水力学 | FieldCraft 自由表面 LBM 浮力・浸水解析 |
+| --- | --- |
+| ![3D浸水静水力学グラフ](evidence/hydrostatics_plot.png) | ![自由表面LBM浮力・浸水解析](evidence/float_sim_plot.png) |
+
+| FieldCraft 3D 水流 CFD 流線 | LBM CFD 2流速比較サマリー |
+| --- | --- |
+| ![3D水流CFD流線](evidence/cfd_3d_streamlines.png) | ![LBM CFDサマリー](evidence/cfd_summary_plot.png) |
+
+| FieldCraft 静構造 FEA（von Mises 応力） | FieldCraft 静構造 FEA（変位分布） |
+| --- | --- |
+| ![FEA von Mises 応力](evidence/fea_von_mises.png) | ![FEA 変位分布](evidence/fea_displacement.png) |
+
+## Bambu Lab A1 mini スライサー＆4色最適化
+
+| A1 mini 3D ツールパス＆プロファイル比較 | 実 G-code 4層断面＆PIP 隙間拡大 |
+| --- | --- |
+| ![A1 mini ツールパス比較](evidence/slicer_a1m_overview.png) | ![実G-code 4層断面](evidence/slicer_a1m_layers.png) |
+
+| 色分け 3 モード比較 | 4色フルカラー配色最適化（交換 415 回→4 回） | Z層 4 色プリント・レシピ |
+| --- | --- | --- |
+| ![色分けモード比較](evidence/slicer_a1m_colors.png) | ![4色最適化比較](evidence/slicer_a1m_4color_opt.png) | ![Z層4色レシピ](evidence/slicer_a1m_pattern4_guide.png) |
+
 ## この版のデータ
 
 - **CAD・生成スクリプト・パラメータ**: [bath_boat.sc](cad/bath_boat.sc) / [bath_boat.json](source/bath_boat.json) / [slice_a1_mini.py](source/slice_a1_mini.py) / [build_and_print_a1mini.py](source/build_and_print_a1mini.py)
 - **CAE 解析スクリプト**: [verify_hydrostatics.py](source/verify_hydrostatics.py) / [run_float_sim.py](source/run_float_sim.py) / [run_cfd.py](source/run_cfd.py) / [run_fea.py](source/run_fea.py)
 - **書き出し・スライス設定・実 G-code 入り 3MF**: [bath_boat.step](exports/bath_boat.step) / [bath_boat.stl](exports/bath_boat.stl) / [bath_boat_pip.3mf](exports/bath_boat_pip.3mf) / [bath_boat_a1mini_zband.gcode.3mf](print/bath_boat_a1mini_zband.gcode.3mf) / [result.json](print/result.json)
-- **ビジュアル・解析証拠**: [iso.png](evidence/iso.png) / [rear_iso.png](evidence/rear_iso.png) / [section_y0.png](evidence/section_y0.png) / [hydrostatics_plot.png](evidence/hydrostatics_plot.png) / [float_sim_plot.png](evidence/float_sim_plot.png) / [fea_von_mises.png](evidence/fea_von_mises.png) / [slicer_a1m_layers.png](evidence/slicer_a1m_layers.png)
 - **ファイル一覧と SHA-256**: [manifest.csv](manifest.csv)
 
 ## 確認結果と残った問題

@@ -83,6 +83,11 @@
 | ![パドル r00 の CAD レンダ](designs/nni-s01-paddle/r00/evidence/iso.png) | ![バンガード r00 の CAD レンダ](designs/nni-s02-vanguard/r00/evidence/mk2_iso.png) |
 | 初代おふろタグボート（`148 × 82 mm`・4枚羽根パドル水車・浸水限界 `Z=17.5 mm`）。[設計記録](designs/nni-s01-paddle/r00/README.md) · [STEP](designs/nni-s01-paddle/r00/exports/bath_boat.step) · [スライス済み3MF](designs/nni-s01-paddle/r00/print/bath_boat_a1mini_zband.gcode.3mf) | 第2世代おふろレスキュー艇（船底刻印 `HRX-02 AQUA-VANGUARD`・`163.5 × 87.6 mm`・6枚羽根タービン・浸水限界 `Z=18.5 mm`）。[設計記録](designs/nni-s02-vanguard/r00/README.md) · [STEP](designs/nni-s02-vanguard/r00/exports/bath_boat_mk2.step) · [スライス済み3MF](designs/nni-s02-vanguard/r00/print/hrx02_mk2_patternB_a1mini.gcode.3mf) |
 
+| FieldCraft 3D 流体・浮力シミュレーション（NNI-S02） | 微視的 PIP G-code 監査（軸受 6 断面・NNI-S02） |
+| --- | --- |
+| ![3D VTK 流体シミュレーション](designs/nni-s02-vanguard/r00/evidence/mk2_vtk_fluid_preview.png) | ![微視的 PIP G-code 監査](designs/nni-s02-vanguard/r00/evidence/mk2_pip_gcode_audit.png) |
+| 自由表面 LBM による浸水ゼロ検証・曳航水槽・風洞・GZ 復原力・FEA の詳細は [バンガード r00](designs/nni-s02-vanguard/r00/README.md) と [パドル r00](designs/nni-s01-paddle/r00/README.md) に全画像を収録しています。 | 軸受 6 高さの G-code を実吐出幅 `0.42 mm` で監査し、サポートレス PIP の非溶着を確認しています。画像はシミュレーション・スライサー監査結果であり実物写真ではありません。 |
+
 印刷完了は、外観・強度・耐久性・浮力や子どもの使用可否を確認したことを意味しません。公開記録に、子どもの使用を承認した版はありません。v04には保存CADのハッシュ不一致が残り、再梱包は停止しています。[照合記録](docs/evidence/v04-packaging-check.json)
 
 ## バス設計の一例：v09
