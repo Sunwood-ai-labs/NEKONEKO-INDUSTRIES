@@ -44,13 +44,19 @@
 | --- | --- |
 | ![3D浸水静水力学グラフ](evidence/hydrostatics_plot.png) | ![自由表面LBM浮力・浸水解析](evidence/float_sim_plot.png) |
 
-| FieldCraft 3D 水流 CFD 流線 | LBM CFD 2流速比較サマリー |
-| --- | --- |
-| ![3D水流CFD流線](evidence/cfd_3d_streamlines.png) | ![LBM CFDサマリー](evidence/cfd_summary_plot.png) |
+| FieldCraft 3D 水流 CFD 流線 | 水流 CFD 断面スライス | LBM CFD 2流速比較サマリー |
+| --- | --- | --- |
+| ![3D水流CFD流線](evidence/cfd_3d_streamlines.png) | ![水流CFD断面スライス](evidence/cfd_flow_slice.png) | ![LBM CFDサマリー](evidence/cfd_summary_plot.png) |
 
 | FieldCraft 静構造 FEA（von Mises 応力） | FieldCraft 静構造 FEA（変位分布） |
 | --- | --- |
 | ![FEA von Mises 応力](evidence/fea_von_mises.png) | ![FEA 変位分布](evidence/fea_displacement.png) |
+
+## 設計進化の履歴（v1 → v2 → v3 → v4）
+
+| v1 初期案 | v2 モノコック案 | v3 PIP 初期案 |
+| --- | --- | --- |
+| ![v1初期案](evidence/v1_initial_iso.jpg) | ![v2モノコック案](evidence/v2_monocoque_iso.jpg) | ![v3 PIP初期案](evidence/v3_pip_initial_iso.jpg) |
 
 ## Bambu Lab A1 mini スライサー＆4色最適化
 
@@ -58,9 +64,9 @@
 | --- | --- |
 | ![A1 mini ツールパス比較](evidence/slicer_a1m_overview.png) | ![実G-code 4層断面](evidence/slicer_a1m_layers.png) |
 
-| 色分け 3 モード比較 | 4色フルカラー配色最適化（交換 415 回→4 回） | Z層 4 色プリント・レシピ |
-| --- | --- | --- |
-| ![色分けモード比較](evidence/slicer_a1m_colors.png) | ![4色最適化比較](evidence/slicer_a1m_4color_opt.png) | ![Z層4色レシピ](evidence/slicer_a1m_pattern4_guide.png) |
+| 色分け 3 モード比較 | 1色・2色・3色パターン比較 | 4色フルカラー配色最適化（交換 415 回→4 回） | Z層 4 色プリント・レシピ |
+| --- | --- | --- | --- |
+| ![色分けモード比較](evidence/slicer_a1m_colors.png) | ![1〜3色パターン比較](evidence/slicer_a1m_123colors.png) | ![4色最適化比較](evidence/slicer_a1m_4color_opt.png) | ![Z層4色レシピ](evidence/slicer_a1m_pattern4_guide.png) |
 
 ## この版のデータ
 

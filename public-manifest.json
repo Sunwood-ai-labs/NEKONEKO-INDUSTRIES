@@ -90,8 +90,8 @@
     },
     {
       "path": "designs/nni-s01-paddle/r00/README.md",
-      "bytes": 7646,
-      "sha256": "03041ca995133e461c8870ccc5112af90e77668d8ccc3eadac4f4472dc14db59"
+      "bytes": 8153,
+      "sha256": "268ed1ab1ab2f20241eea6011d8b3622a65ff0fec21226372b72f8237a775daf"
     },
     {
       "path": "designs/nni-s01-paddle/r00/cad/bath_boat.sc",
@@ -102,6 +102,11 @@
       "path": "designs/nni-s01-paddle/r00/evidence/cfd_3d_streamlines.png",
       "bytes": 197672,
       "sha256": "f4662cc55806016f0f53c8e06a8ebef5e48769c589a51ad4efb9292a6d043533"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/evidence/cfd_flow_slice.png",
+      "bytes": 136786,
+      "sha256": "efac12668c88d1d006f5d0b225934e84703d64691e019e0533ebf15f5ace7037"
     },
     {
       "path": "designs/nni-s01-paddle/r00/evidence/cfd_summary.json",
@@ -204,6 +209,11 @@
       "sha256": "a4a8bf65edd7d19502c0d22ee5ac8da9d72cbe41ad3b9374d19798d589045ed9"
     },
     {
+      "path": "designs/nni-s01-paddle/r00/evidence/slicer_a1m_123colors.png",
+      "bytes": 415131,
+      "sha256": "5f34e5836115b42beedd929ad7718d2d39cf511befc89e025899ea2504130e46"
+    },
+    {
       "path": "designs/nni-s01-paddle/r00/evidence/slicer_a1m_4color_opt.png",
       "bytes": 424082,
       "sha256": "ad1f4af81a683761c7157e239452ef1b3db927ce9be2854aae4ff6281f3afc21"
@@ -239,6 +249,21 @@
       "sha256": "0e496545c20a4250be55d35b39e559527c0c0deb16d340ae439a5b93dd6a6690"
     },
     {
+      "path": "designs/nni-s01-paddle/r00/evidence/v1_initial_iso.jpg",
+      "bytes": 147408,
+      "sha256": "c22aa098124fcc1579178e1d55f4bec0b9b399d846a767586cd13dc6ca66d92b"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/evidence/v2_monocoque_iso.jpg",
+      "bytes": 148958,
+      "sha256": "1e1cec3993744350c6642ba9c6ccc12c6d171a712fba845ffb28075d04799107"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/evidence/v3_pip_initial_iso.jpg",
+      "bytes": 150144,
+      "sha256": "c504d32359314508c99b74162a85ed5e4094e1043d9a9131d7d0de6321397b5a"
+    },
+    {
       "path": "designs/nni-s01-paddle/r00/exports/bath_boat.step",
       "bytes": 580992,
       "sha256": "f2d711b5f57e4d8ecd51d6d5a5a17b11c47d505bf3d00b847700a02647e71808"
@@ -255,8 +280,8 @@
     },
     {
       "path": "designs/nni-s01-paddle/r00/manifest.csv",
-      "bytes": 4571,
-      "sha256": "ef1599bd904c5d0ae11c877c4bf65225f056b921fff81ec25f0018c75d2c5d9e"
+      "bytes": 5108,
+      "sha256": "7ae5d0fd3a721cca067a189c4e52e21ec168640b390fa790724730967029d37d"
     },
     {
       "path": "designs/nni-s01-paddle/r00/print/bath_boat_a1mini_zband.gcode.3mf",
@@ -325,8 +350,8 @@
     },
     {
       "path": "designs/nni-s02-vanguard/r00/README.md",
-      "bytes": 9329,
-      "sha256": "de9d3d432e4ea86e72a53f9e96d14b20eee24a1aae96dc6267068614c04f30a4"
+      "bytes": 10018,
+      "sha256": "1cd6c72d620b5e9784efc74beb6b481a131f9dfb996f26527704b3e6bd40772e"
     },
     {
       "path": "designs/nni-s02-vanguard/r00/cad/bath_boat_mk2.sc",
@@ -379,6 +404,11 @@
       "sha256": "3ea7480614f49b338ece811376c2c6f2316e41aa4df3d73d84ee6e7575299424"
     },
     {
+      "path": "designs/nni-s02-vanguard/r00/evidence/mk2_3d_sim_preview.png",
+      "bytes": 190142,
+      "sha256": "68c4278d6e4be6a958d55536c47f23776588fe117fef8d596cff529332d4e991"
+    },
+    {
       "path": "designs/nni-s02-vanguard/r00/evidence/mk2_ab_print_compare.png",
       "bytes": 363196,
       "sha256": "a2c66bef1b061d0d69eeca3cdc5c2e37ba681a686daa5741244b37167dc40a9c"
@@ -394,9 +424,19 @@
       "sha256": "947758aa0478fd781a823b6b196815ce8dcde4c5b596457828d0aefe95a62239"
     },
     {
+      "path": "designs/nni-s02-vanguard/r00/evidence/mk2_float_3d_sim.mp4",
+      "bytes": 1084599,
+      "sha256": "9110dcb8f16278b7defcd1dd790720ed66e8fbb65eafb6408b1c4057628ba177"
+    },
+    {
       "path": "designs/nni-s02-vanguard/r00/evidence/mk2_front.png",
       "bytes": 42675,
       "sha256": "fd215e98799eeb0fba425503c0491fdffbfbf1913aab1eef31af468ff505b854"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/evidence/mk2_gz_stability_3d.mp4",
+      "bytes": 277460,
+      "sha256": "5c4d9037ea0daed1815b5935ba736a61f0414b49a6ede426cb1391ec6d6dda97"
     },
     {
       "path": "designs/nni-s02-vanguard/r00/evidence/mk2_gz_stability_preview.png",
@@ -407,6 +447,16 @@
       "path": "designs/nni-s02-vanguard/r00/evidence/mk2_iso.png",
       "bytes": 724682,
       "sha256": "43cadd73328fd4d5c4d0e5c5b1e4c98a6b9c3c022500fbbbdba2252a6d9870bf"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/evidence/mk2_iso_safe.png",
+      "bytes": 723895,
+      "sha256": "5b675f4b7257a3c674d8c570d6859da7d40cf71cbc7ad5fbae95fa2bb67a4c2c"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/evidence/mk2_jet_and_fea_3d.mp4",
+      "bytes": 678395,
+      "sha256": "b558813f4bf0170a98e2543298b52dfd37c257ed9ab64011598b95f60265665c"
     },
     {
       "path": "designs/nni-s02-vanguard/r00/evidence/mk2_jet_fea_preview.png",
@@ -469,14 +519,29 @@
       "sha256": "3dc4337fa51f1e1a33677869c480200c60887471b14b3617e1fa50ae7159f377"
     },
     {
+      "path": "designs/nni-s02-vanguard/r00/evidence/mk2_towing_and_wind_3d.mp4",
+      "bytes": 1162297,
+      "sha256": "b422438f16e0d7c7aa4e4e959307f89366774e65d2b68a8a9150999fef9a8137"
+    },
+    {
       "path": "designs/nni-s02-vanguard/r00/evidence/mk2_towing_wind_preview.png",
       "bytes": 181507,
       "sha256": "fbd9d66cf65f0596a0c737640aef1c9a3206fbaf89857c1942a3e4a4c0fa2915"
     },
     {
+      "path": "designs/nni-s02-vanguard/r00/evidence/mk2_vtk_fluid_3d.mp4",
+      "bytes": 2853595,
+      "sha256": "2af2d219dd29fb636b40f92877082fbaec83aad6919a358b8ce2692a5244591a"
+    },
+    {
       "path": "designs/nni-s02-vanguard/r00/evidence/mk2_vtk_fluid_preview.png",
       "bytes": 540618,
       "sha256": "4a836effcdbce528d2de473437d81343ef1391e105449a84cddb6970435661c0"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/evidence/mk2_vtk_stability_fea_3d.mp4",
+      "bytes": 450741,
+      "sha256": "0fa86c09d93c6e9a3047969daa58703484aeb33d7328d1ed9276aff235bf15fd"
     },
     {
       "path": "designs/nni-s02-vanguard/r00/evidence/mk2_vtk_stability_fea_preview.png",
@@ -510,8 +575,8 @@
     },
     {
       "path": "designs/nni-s02-vanguard/r00/manifest.csv",
-      "bytes": 4937,
-      "sha256": "56abe2515f97db9b8ed6f87c46b9165b31305c1051221db0cdc40e60151cd90b"
+      "bytes": 5814,
+      "sha256": "4d446700ba17be21bb7102118302b8b9fc2429f21af849ed49599bb654c186f5"
     },
     {
       "path": "designs/nni-s02-vanguard/r00/print/hrx02_mk2_patternB_a1mini.gcode.3mf",

@@ -23,9 +23,9 @@
 
 ※以下は SolidCraft による CAD レンダリングおよび断面監査画像であり、実機造形写真ではありません。
 
-| 前方アイソメ | 後方アイソメ（6枚羽根ハイドロタービン） |
-| --- | --- |
-| ![前方アイソメ](evidence/mk2_iso.png) | ![後方アイソメ](evidence/mk2_rear_iso.png) |
+| 前方アイソメ（初期形状） | 前方アイソメ（突起除去・安全改修版） | 後方アイソメ（6枚羽根ハイドロタービン） |
+| --- | --- | --- |
+| ![前方アイソメ](evidence/mk2_iso.png) | ![安全改修版前方アイソメ](evidence/mk2_iso_safe.png) | ![後方アイソメ](evidence/mk2_rear_iso.png) |
 
 | 上面図 | 側面図 | 正面図 | 船底刻印（`HRX-02 AQUA-VANGUARD`） |
 | --- | --- | --- | --- |
@@ -41,9 +41,11 @@
 
 ## 造船 CAE 3D シミュレーション結果（FieldCraft 0.8.1）
 
-| 3D VTK 流体・浮力シミュレーション | 3D 復原力＆静構造 FEA プレビュー |
-| --- | --- |
-| ![3D VTK流体シミュレーション](evidence/mk2_vtk_fluid_preview.png) | ![3D復原力＆FEA](evidence/mk2_vtk_stability_fea_preview.png) |
+| 3D VTK 流体・浮力シミュレーション | 3D 復原力＆静構造 FEA プレビュー | 自由表面 LBM 3D シミュレーション |
+| --- | --- | --- |
+| ![3D VTK流体シミュレーション](evidence/mk2_vtk_fluid_preview.png) | ![3D復原力＆FEA](evidence/mk2_vtk_stability_fea_preview.png) | ![自由表面3Dシミュレーション](evidence/mk2_3d_sim_preview.png) |
+
+- **3D シミュレーション動画（MP4・全 6 本収録）**: [3D VTK 流体](evidence/mk2_vtk_fluid_3d.mp4) / [3D 復原力＆FEA](evidence/mk2_vtk_stability_fea_3d.mp4) / [自由表面 3D 浮遊](evidence/mk2_float_3d_sim.mp4) / [曳航水槽＆風洞](evidence/mk2_towing_and_wind_3d.mp4) / [GZ 復原力](evidence/mk2_gz_stability_3d.mp4) / [ジェット噴流＆FEA](evidence/mk2_jet_and_fea_3d.mp4)
 
 | 曳航水槽＆風洞テスト | GZ 復原力曲線（65°まで正の復原てこ） | ジェット噴流＆FEA |
 | --- | --- | --- |
