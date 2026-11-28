@@ -350,8 +350,8 @@
     },
     {
       "path": "designs/nni-s02-vanguard/r00/README.md",
-      "bytes": 10018,
-      "sha256": "1cd6c72d620b5e9784efc74beb6b481a131f9dfb996f26527704b3e6bd40772e"
+      "bytes": 10190,
+      "sha256": "fcc8fcb4b624d32c8358f3680c3629c5a93cf41f5e0e7835d5fb24d09378a48e"
     },
     {
       "path": "designs/nni-s02-vanguard/r00/cad/bath_boat_mk2.sc",
@@ -574,9 +574,14 @@
       "sha256": "a6b1027566d0ca73261ca89b8fafc3653b2c1ee6976ee92787141f4fd4da9796"
     },
     {
+      "path": "designs/nni-s02-vanguard/r00/makerworld/README.md",
+      "bytes": 7544,
+      "sha256": "e325ab234952b3062d1068c67e99b16e1b8bb5666c9848e1b6906f361dd918ce"
+    },
+    {
       "path": "designs/nni-s02-vanguard/r00/manifest.csv",
-      "bytes": 5814,
-      "sha256": "4d446700ba17be21bb7102118302b8b9fc2429f21af849ed49599bb654c186f5"
+      "bytes": 5910,
+      "sha256": "aee42e5288e91d05c696a90fc8b6a2841099cd32611c02726cad105615deb99d"
     },
     {
       "path": "designs/nni-s02-vanguard/r00/print/hrx02_mk2_patternB_a1mini.gcode.3mf",

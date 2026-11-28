@@ -70,6 +70,7 @@
 - **CAD・生成スクリプト・パラメータ**: [bath_boat_mk2.sc](cad/bath_boat_mk2.sc) / [bath_boat_mk2.json](source/bath_boat_mk2.json) / [build_mk2_b_a1mini.py](source/build_mk2_b_a1mini.py) / [slice_mk2_a1_mini.py](source/slice_mk2_a1_mini.py) / [audit_pip_gcode.py](source/audit_pip_gcode.py)
 - **CAE 解析スクリプト**: [verify_hydrostatics.py](source/verify_hydrostatics.py) / [run_float_sim.py](source/run_float_sim.py) / [run_marine_suite.py](source/run_marine_suite.py) / [run_fea.py](source/run_fea.py)
 - **書き出し・スライス設定・実 G-code 入り 3MF**: [bath_boat_mk2.step](exports/bath_boat_mk2.step) / [bath_boat_mk2.stl](exports/bath_boat_mk2.stl) / [bath_boat_mk2_ams3color_B.3mf](exports/bath_boat_mk2_ams3color_B.3mf) / [bath_boat_mk2_ams3color_A.3mf](exports/bath_boat_mk2_ams3color_A.3mf) / [hrx02_mk2_patternB_a1mini.gcode.3mf](print/hrx02_mk2_patternB_a1mini.gcode.3mf)
+- **MakerWorld 公開パック**: [makerworld/README.md](makerworld/README.md)（英語＋日本語説明文・タグ・アップロード対応表・実物写真待ち）
 - **ファイル一覧と SHA-256**: [manifest.csv](manifest.csv)
 
 ## 確認結果と残った問題
