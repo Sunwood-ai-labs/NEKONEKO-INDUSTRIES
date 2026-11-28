@@ -1,0 +1,61 @@
+{
+  "cuts_024mm": [
+    {
+      "target_z_mm": 29.0,
+      "layer_num": 121,
+      "actual_z_mm": 29.0
+    },
+    {
+      "target_z_mm": 40.0,
+      "layer_num": 167,
+      "actual_z_mm": 40.04
+    },
+    {
+      "target_z_mm": 50.5,
+      "layer_num": 211,
+      "actual_z_mm": 50.6
+    },
+    {
+      "target_z_mm": 54.8,
+      "layer_num": 229,
+      "actual_z_mm": 54.92
+    }
+  ],
+  "cuts_020mm": [
+    {
+      "target_z_mm": 29.0,
+      "layer_num": 145,
+      "actual_z_mm": 29.0
+    },
+    {
+      "target_z_mm": 40.0,
+      "layer_num": 200,
+      "actual_z_mm": 40.0
+    },
+    {
+      "target_z_mm": 50.5,
+      "layer_num": 253,
+      "actual_z_mm": 50.6
+    },
+    {
+      "target_z_mm": 54.8,
+      "layer_num": 274,
+      "actual_z_mm": 54.8
+    }
+  ],
+  "grams_per_slot_024mm": {
+    "1": 94.4,
+    "2": 12.4,
+    "3": 1.4,
+    "4": 4.1
+  },
+  "grams_per_slot_020mm": {
+    "1": 97.5,
+    "2": 12.9,
+    "3": 1.5,
+    "4": 4.2
+  },
+  "purge_waste_g": 4.0,
+  "time_024mm_range": "2h41m~2h46m",
+  "time_020mm_range": "3h36m~4h02m"
+}

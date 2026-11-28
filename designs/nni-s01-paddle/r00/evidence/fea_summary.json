@@ -1,0 +1,113 @@
+{
+  "element_type": "tet4 (linear)",
+  "elements": 144633,
+  "nodes": 37536,
+  "material": {
+    "name": "ABS_PETG",
+    "E_MPa": 2200.0,
+    "poisson": 0.35
+  },
+  "load_N": [
+    0.0,
+    0.0,
+    -20.0
+  ],
+  "max_displacement_mm": 0.00111,
+  "max_displacement_node": 37305,
+  "max_displacement_xyz_mm": [
+    6.187,
+    -1.395,
+    40.0
+  ],
+  "max_von_mises_MPa": 0.1245,
+  "max_von_mises_node": 37301,
+  "max_von_mises_xyz_mm": [
+    6.716,
+    -1.747,
+    39.568
+  ],
+  "reactions_csv_rows": [
+    {
+      "set": "PIN_F",
+      "nodes": "1",
+      "fx [N]": "0",
+      "fy [N]": "0.00000000000010573486530773835",
+      "fz [N]": "0.017676491664093116",
+      "mx [N·mm]": "0.439360769316562",
+      "my [N·mm]": "-0.6124763012390694",
+      "mz [N·mm]": "0.000000000003663628532535349"
+    },
+    {
+      "set": "PIN_R",
+      "nodes": "1",
+      "fx [N]": "0.0000000000004005394648766425",
+      "fy [N]": "-0.00000000000016960524239391372",
+      "fz [N]": "-0.0031659296783572914",
+      "mx [N·mm]": "-0.0751902775644305",
+      "my [N·mm]": "-0.1098761934767986",
+      "mz [N·mm]": "-0.000000000003626452978446264"
+    },
+    {
+      "set": "SUP_KEEL",
+      "nodes": "617",
+      "fx [N]": "0.0000000000004005394648766425",
+      "fy [N]": "-0.00000000000006387037708617538",
+      "fz [N]": "19.99999999999973",
+      "mx [N·mm]": "-0.297024038641881",
+      "my [N·mm]": "-207.75585887774983",
+      "mz [N·mm]": "0.00000000000003717555408908452"
+    },
+    {
+      "set": "total",
+      "nodes": "37536",
+      "fx [N]": "0.0000000000004005394648766425",
+      "fy [N]": "-0.00000000000006387037708617538",
+      "fz [N]": "19.99999999999973",
+      "mx [N·mm]": "-0.297024038641881",
+      "my [N·mm]": "-207.75585887774983",
+      "mz [N·mm]": "0.00000000000003717555408908452"
+    },
+    {
+      "set": "applied",
+      "nodes": "",
+      "fx [N]": "0",
+      "fy [N]": "0",
+      "fz [N]": "-20.000000000000004",
+      "mx [N·mm]": "",
+      "my [N·mm]": "",
+      "mz [N·mm]": ""
+    }
+  ],
+  "stdout_summary": {
+    "definitions": {
+      "boundary_conditions": 3,
+      "contacts": 0,
+      "couplings": 0,
+      "datums": 0,
+      "defeatures": 0,
+      "face_merges": 0,
+      "face_splits": 0,
+      "fluid_domains": 0,
+      "initial_fields": 0,
+      "loads": 1,
+      "masses": 0,
+      "materials": 1,
+      "partitions": 0,
+      "reference_points": 0,
+      "sections": 1,
+      "seeds": 0,
+      "sets": 5,
+      "size_controls": 0,
+      "springs": 0,
+      "steps": 1,
+      "stitches": 0,
+      "ties": 0
+    },
+    "display_units": "mm-t-s-N-MPa",
+    "elements": {
+      "tet4": 144633
+    },
+    "nodes": 37536,
+    "own_units": true
+  }
+}

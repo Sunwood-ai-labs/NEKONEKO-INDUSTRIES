@@ -1,0 +1,17 @@
+{
+  "model": "NNI-S01",
+  "codename_ja": "パドル",
+  "codename_en": "PADDLE",
+  "display_name": "パドル（NNI-S01 PADDLE）",
+  "status": "current_agent_selected_name",
+  "provisional": true,
+  "division": "shipbuilding",
+  "source_project": "bath-toy-boat (v4)",
+  "naming_rationale": {
+    "origin": "paddle は水をかくオールや外輪船の水車羽根を指す英語。出典: https://dictionary.cambridge.org/dictionary/english/paddle",
+    "design_connection": "船尾の高床スピルウェイ内に4枚羽根のPrint-in-Placeパドル水車を備え、煙突から注いだお湯で回るおふろタグボート。",
+    "callability": "パドルはカタカナ3文字で発音しやすく、子どもや会話でも呼びやすい。",
+    "alternatives": "タグは船種そのもので親しみやすいが、別語のタグ（荷札・ラベル）と紛らわしい。スプラッシュは水遊びの楽しさを表すが、6文字でやや長く特定の機構を指しにくい。",
+    "selection_reason": "本機最大の特徴である水車ギミックと水上の役割を、短く馴染みのある既存英語1語で結び付けられる。"
+  }
+}

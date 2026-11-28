@@ -166,3 +166,10 @@ node_modules/
 # Note articles assets
 !/docs/note/assets/*.png
 !/docs/note/assets/*.jpg
+
+# Shipbuilding Division (SolidCraft x FieldCraft: NNI-S01 / NNI-S02)
+!/designs/nni-s01-paddle/
+!/designs/nni-s01-paddle/**
+!/designs/nni-s02-vanguard/
+!/designs/nni-s02-vanguard/**
+

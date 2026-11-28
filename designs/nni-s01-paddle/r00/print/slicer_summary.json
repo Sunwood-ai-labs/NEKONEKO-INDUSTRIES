@@ -1,0 +1,104 @@
+{
+  "cases": [
+    {
+      "case_id": "std_020",
+      "process_profile": "0.20mm Standard @BBL A1M",
+      "overrides": {},
+      "model_time_str": "2h 40m 22s",
+      "total_time_str": "2h 40m 41s",
+      "total_time_s": 9641,
+      "total_layers": 300,
+      "filament_length_m": 30.85,
+      "filament_weight_g": 93.48,
+      "effective_density_g_cm3": 0.536,
+      "estimated_draft_mm": 9.0,
+      "downflood_limit_mm": 17.5,
+      "feature_type_times": {
+        "Bottom surface": 326.73687744140625,
+        "Bridge": 715.7098999023438,
+        "Custom": 34.74521255493164,
+        "Gap infill": 10.538397789001465,
+        "Inner wall": 1365.450439453125,
+        "Internal solid infill": 1397.1878662109375,
+        "Outer wall": 1748.791015625,
+        "Overhang wall": 67.74864196777344,
+        "Sparse infill": 2700.00146484375,
+        "Top surface": 340.59771728515625,
+        "Travel": 949.5389404296875,
+        "Undefined": 934.0015869140625
+      },
+      "gcode_path": "C:\\Users\\makim\\.gemini\\antigravity\\scratch\\bath-toy-boat\\cad\\slicer\\std_020\\plate_1.gcode"
+    },
+    {
+      "case_id": "draft_024_3w",
+      "process_profile": "0.24mm Draft @BBL A1M",
+      "overrides": {
+        "wall_loops": "3",
+        "sparse_infill_density": "15%"
+      },
+      "model_time_str": "2h 40m 7s",
+      "total_time_str": "2h 40m 26s",
+      "total_time_s": 9626,
+      "total_layers": 250,
+      "filament_length_m": 37.04,
+      "filament_weight_g": 112.26,
+      "effective_density_g_cm3": 0.644,
+      "estimated_draft_mm": 10.8,
+      "downflood_limit_mm": 17.5,
+      "feature_type_times": {
+        "Bottom surface": 317.7997741699219,
+        "Bridge": 707.9052124023438,
+        "Custom": 34.73886489868164,
+        "Gap infill": 12.766587257385254,
+        "Inner wall": 2334.461181640625,
+        "Internal solid infill": 1396.83056640625,
+        "Outer wall": 1507.280029296875,
+        "Overhang wall": 89.65377807617188,
+        "Sparse infill": 2095.69287109375,
+        "Top surface": 332.93560791015625,
+        "Travel": 812.6923217773438,
+        "Undefined": 797.1598510742188
+      },
+      "gcode_path": "C:\\Users\\makim\\.gemini\\antigravity\\scratch\\bath-toy-boat\\cad\\slicer\\draft_024_3w\\plate_1.gcode"
+    },
+    {
+      "case_id": "watertight_020_3w",
+      "process_profile": "0.20mm Standard @BBL A1M",
+      "overrides": {
+        "wall_loops": "3",
+        "sparse_infill_density": "20%",
+        "sparse_infill_pattern": "gyroid"
+      },
+      "model_time_str": "3h 56m 16s",
+      "total_time_str": "3h 56m 35s",
+      "total_time_s": 14195,
+      "total_layers": 300,
+      "filament_length_m": 38.31,
+      "filament_weight_g": 116.12,
+      "effective_density_g_cm3": 0.666,
+      "estimated_draft_mm": 11.2,
+      "downflood_limit_mm": 17.5,
+      "feature_type_times": {
+        "Bottom surface": 317.7998046875,
+        "Bridge": 694.9609375,
+        "Custom": 34.744911193847656,
+        "Gap infill": 12.821396827697754,
+        "Inner wall": 2687.81884765625,
+        "Internal solid infill": 1380.931640625,
+        "Outer wall": 1735.55419921875,
+        "Overhang wall": 79.94540405273438,
+        "Sparse infill": 5939.68896484375,
+        "Top surface": 348.9499816894531,
+        "Travel": 976.9849853515625,
+        "Undefined": 961.4476318359375
+      },
+      "gcode_path": "C:\\Users\\makim\\.gemini\\antigravity\\scratch\\bath-toy-boat\\cad\\slicer\\watertight_020_3w\\plate_1.gcode"
+    }
+  ],
+  "ams_4color_estimate": {
+    "ams_layer_swaps": 415,
+    "ams_est_time": "9時間42分",
+    "ams_est_purge_g": 157.7,
+    "ams_est_total_g": 273.8
+  }
+}

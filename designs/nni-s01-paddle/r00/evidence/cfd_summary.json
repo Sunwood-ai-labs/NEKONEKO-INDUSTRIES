@@ -1,0 +1,48 @@
+[
+  {
+    "case": "u15",
+    "U_mm_s": 1.5,
+    "end_time_s": 24.0,
+    "grid_cells": [
+      140,
+      80,
+      24
+    ],
+    "total_cells": 268800,
+    "solid_cells": 21043,
+    "spacing_mm": 2.0,
+    "saved_frames": 9,
+    "final_time_s": 24.0,
+    "final_step": 360,
+    "max_fluid_speed_mm_s": 2.8297,
+    "pressure_min_Pa": -0.00561,
+    "pressure_max_Pa": 0.016012,
+    "final_drag_uN": 25.2382,
+    "mean_last25pct_drag_uN": 20.0655,
+    "final_lift_uN": -2809.3249,
+    "final_side_force_uN": -0.0172
+  },
+  {
+    "case": "u30",
+    "U_mm_s": 3.0,
+    "end_time_s": 12.0,
+    "grid_cells": [
+      140,
+      80,
+      24
+    ],
+    "total_cells": 268800,
+    "solid_cells": 21043,
+    "spacing_mm": 2.0,
+    "saved_frames": 9,
+    "final_time_s": 12.0,
+    "final_step": 360,
+    "max_fluid_speed_mm_s": 5.5226,
+    "pressure_min_Pa": -0.032659,
+    "pressure_max_Pa": 0.064653,
+    "final_drag_uN": 56.0098,
+    "mean_last25pct_drag_uN": 61.8328,
+    "final_lift_uN": -11198.9623,
+    "final_side_force_uN": 1.3134
+  }
+]

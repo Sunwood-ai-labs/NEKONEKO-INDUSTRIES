@@ -1,0 +1,19 @@
+{
+  "model": "NNI-S02",
+  "codename_ja": "バンガード",
+  "codename_en": "VANGUARD",
+  "display_name": "バンガード（NNI-S02 VANGUARD）",
+  "status": "current_agent_selected_name",
+  "provisional": true,
+  "division": "shipbuilding",
+  "hull_marking": "HRX-02 AQUA-VANGUARD",
+  "predecessor_model": "NNI-S01",
+  "source_project": "bath-toy-boat-mk2",
+  "naming_rationale": {
+    "origin": "vanguard は先鋒・最前線・先駆者を意味する英語。出典: https://dictionary.cambridge.org/dictionary/english/vanguard",
+    "design_connection": "前作パドル（NNI-S01）から鋭いV字フレア船首・ステルスブリッジ・6枚羽根タービンへ刷新したレスキュー艇であり、船底に実刻印されている開発コードネーム HRX-02 AQUA-VANGUARD の主名を引き継いでいる。",
+    "callability": "バンガードはカタカナ5文字でSFメカ風の響きと読みやすさを両立しており、会話でも呼びやすい。",
+    "alternatives": "アクアは短く水上の役割を示すが汎用すぎて船種や先進性が伝わりにくい。クルーザーは船種として分かりやすいが、船底刻印の AQUA-VANGUARD との対応が弱くなる。",
+    "selection_reason": "利用者の「SF機体風の開発コードネームを船底に刻印したい」という要望で決定された船底刻印 HRX-02 AQUA-VANGUARD と完全に一致しつつ、ネコネコインダストリーの日本語主名規則に適合する。"
+  }
+}

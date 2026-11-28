@@ -8,9 +8,9 @@
 >
 > Wonder to Go.
 
-ねこのAI職人たちが乗り物のおもちゃを作る工場をテーマに、FreeCADとA1 miniで設計・試作するプロジェクトです。人間のレビューと造形結果を記録し、次の設計に生かしています。
+ねこのAI職人たちが乗り物のおもちゃを作る工場をテーマに、FreeCAD・SolidCraft・FieldCraftとA1 miniで設計・試作するプロジェクトです。人間のレビューと造形結果を記録し、次の設計に生かしています。
 
-バスに加え、船、車、ローバーの試作・造形検証にも取り組んでいます。独自設計と外部モデルのベンチマークを区別し、完成した印刷物だけでなく、検証片や失敗も記録しています。過去のCADや記録のファイル名には、当時の設計を示す「NEKOMO」が残っています。
+バスに加え、造船部門（船）、車、ローバーの試作・造形検証にも取り組んでいます。独自設計と外部モデルのベンチマークを区別し、完成した印刷物だけでなく、検証片や失敗も記録しています。過去のCADや記録のファイル名には、当時の設計を示す「NEKOMO」が残っています。
 
 ## ねこ船長と、次の冒険へ
 
@@ -71,6 +71,17 @@
 | 英国ナローボート r01 | 窓検証片を送信しRUNNINGを記録 | 検証片の完了・除去性。本体は検証片合格まで未送信 |
 | Porsche911 r08 | 閉床と空洞の設計・スライス検証。未印刷 | タイヤ欠け、支持材除去性。CADレンダーを実写として扱わない |
 | トロール漁船 r05 | サポート材・局所接触のファイル検査合格。未印刷 | 実機材料割当、実物除去性、浮力・強度 |
+| [パドル（NNI-S01 PADDLE） r00](designs/nni-s01-paddle/README.md) | SolidCraft CAD・FieldCraft 自由表面 LBM/FEA・A1 mini スライス／`PASS_FILE_ONLY`（サポート経路 0 件）を確認。未印刷 | 実機印刷、PIP 回転動作、実物浮力・水密性、子ども使用可否 |
+| [バンガード（NNI-S02 VANGUARD） r00](designs/nni-s02-vanguard/README.md) | SolidCraft CAD・GZ 復原力・FieldCraft LBM/FEA・微視的 PIP G-code 監査・`PASS_FILE_ONLY` 済み。2026-11-25 に A1 mini へパターン B 印刷開始（`PREPARE`）まで記録 | 印刷完了後の実物写真、外観品質、PIP 2 機構の実物回転、実物浮力、子ども使用可否 |
+
+## 造船部門（SolidCraft × FieldCraft）
+
+独自設計のおふろ船シリーズ（`NNI-S` 系列）を造船部門として統合しています。完全サポートレス・水密 Print-in-Place（PIP）構造と、3D 浸水静水力学・自由表面 LBM・静構造 FEA・微視的 G-code 監査のフローは [造船部門ドキュメント](docs/shipbuilding-division.md) にまとめています。
+
+| パドル（NNI-S01 PADDLE r00） | バンガード（NNI-S02 VANGUARD r00） |
+| --- | --- |
+| ![パドル r00 の CAD レンダ](designs/nni-s01-paddle/r00/evidence/iso.png) | ![バンガード r00 の CAD レンダ](designs/nni-s02-vanguard/r00/evidence/mk2_iso.png) |
+| 初代おふろタグボート（`148 × 82 mm`・4枚羽根パドル水車・浸水限界 `Z=17.5 mm`）。[設計記録](designs/nni-s01-paddle/r00/README.md) · [STEP](designs/nni-s01-paddle/r00/exports/bath_boat.step) · [スライス済み3MF](designs/nni-s01-paddle/r00/print/bath_boat_a1mini_zband.gcode.3mf) | 第2世代おふろレスキュー艇（船底刻印 `HRX-02 AQUA-VANGUARD`・`163.5 × 87.6 mm`・6枚羽根タービン・浸水限界 `Z=18.5 mm`）。[設計記録](designs/nni-s02-vanguard/r00/README.md) · [STEP](designs/nni-s02-vanguard/r00/exports/bath_boat_mk2.step) · [スライス済み3MF](designs/nni-s02-vanguard/r00/print/hrx02_mk2_patternB_a1mini.gcode.3mf) |
 
 印刷完了は、外観・強度・耐久性・浮力や子どもの使用可否を確認したことを意味しません。公開記録に、子どもの使用を承認した版はありません。v04には保存CADのハッシュ不一致が残り、再梱包は停止しています。[照合記録](docs/evidence/v04-packaging-check.json)
 

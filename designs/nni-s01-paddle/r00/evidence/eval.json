@@ -1,0 +1,1145 @@
+{
+  "bodies": [
+    {
+      "area_mm2": 60689.058999851775,
+      "bbox": {
+        "max": [
+          74.00000000000001,
+          41.00000000000001,
+          60.00000000000001
+        ],
+        "min": [
+          -73.99999999999999,
+          -41.0,
+          -8.160139230994899e-15
+        ]
+      },
+      "center_of_mass": [
+        -6.263178770793579,
+        8.175657778516483e-15,
+        16.041475833982723
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 239,
+      "face_types": {
+        "cone": 8,
+        "cylinder": 23,
+        "other": 2,
+        "plane": 54,
+        "sphere": 1
+      },
+      "faces": 88,
+      "kernel": {
+        "edges": 271,
+        "faces": 99,
+        "shells": 1,
+        "vertices": 179
+      },
+      "mass_g": 215.35443873140855,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "Hull",
+      "notes": [],
+      "vertices": 158,
+      "volume_mm3": 166941.42537318493
+    },
+    {
+      "area_mm2": 2337.777803213026,
+      "bbox": {
+        "max": [
+          23.400000000000006,
+          11.4,
+          50.00000000000002
+        ],
+        "min": [
+          0.5999999999999999,
+          -11.4,
+          -4.440892098500626e-16
+        ]
+      },
+      "center_of_mass": [
+        12.000000000000002,
+        4.165316251898127e-15,
+        33.317438150821715
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 97,
+      "face_types": {
+        "cone": 14,
+        "cylinder": 11,
+        "plane": 10
+      },
+      "faces": 35,
+      "kernel": {
+        "edges": 103,
+        "faces": 37,
+        "shells": 1,
+        "vertices": 68
+      },
+      "mass_g": 5.967354156511441,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "Periscope_Spinner",
+      "notes": [],
+      "vertices": 64,
+      "volume_mm3": 4625.855935280187
+    },
+    {
+      "area_mm2": 1700.5284446298283,
+      "bbox": {
+        "max": [
+          -34.49999999999999,
+          13.500000000000002,
+          29.000000000000004
+        ],
+        "min": [
+          -61.5,
+          -13.500000000000002,
+          -4.440892098500626e-16
+        ]
+      },
+      "center_of_mass": [
+        -48.0,
+        4.761389930275476e-16,
+        19.056952389623532
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 72,
+      "face_types": {
+        "cone": 3,
+        "cylinder": 9,
+        "plane": 14
+      },
+      "faces": 26,
+      "kernel": {
+        "edges": 75,
+        "faces": 27,
+        "shells": 1,
+        "vertices": 50
+      },
+      "mass_g": 3.59475875659274,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "Water_Wheel",
+      "notes": [],
+      "vertices": 48,
+      "volume_mm3": 2786.6346950331317
+    }
+  ],
+  "body_count": 3,
+  "params": [
+    {
+      "comment": "船体全長 mm",
+      "error": null,
+      "expression": "148",
+      "model": false,
+      "name": "hull_len",
+      "unit": "mm",
+      "value": 148.0
+    },
+    {
+      "comment": "船体全幅 mm",
+      "error": null,
+      "expression": "82",
+      "model": false,
+      "name": "hull_w",
+      "unit": "mm",
+      "value": 82.0
+    },
+    {
+      "comment": "船体ハル高 mm",
+      "error": null,
+      "expression": "28",
+      "model": false,
+      "name": "hull_h",
+      "unit": "mm",
+      "value": 28.0
+    },
+    {
+      "comment": "中央平行部長さ (66 + 82 = 148) mm",
+      "error": null,
+      "expression": "66",
+      "model": false,
+      "name": "mid_len",
+      "unit": "mm",
+      "value": 66.0
+    },
+    {
+      "comment": "軽量バスタブ底厚 mm",
+      "error": null,
+      "expression": "3.5",
+      "model": false,
+      "name": "floor_t",
+      "unit": "mm",
+      "value": 3.5
+    },
+    {
+      "comment": "軽量バスタブ側壁厚 mm",
+      "error": null,
+      "expression": "4.0",
+      "model": false,
+      "name": "wall_t",
+      "unit": "mm",
+      "value": 4.0
+    },
+    {
+      "comment": "船首ブルワーク高さ mm",
+      "error": null,
+      "expression": "5",
+      "model": false,
+      "name": "bow_rim_h",
+      "unit": "mm",
+      "value": 5.0
+    },
+    {
+      "comment": "PIPキャプテン舵輪スピナー中心X mm",
+      "error": null,
+      "expression": "12",
+      "model": false,
+      "name": "spinner_x",
+      "unit": "mm",
+      "value": 12.0
+    },
+    {
+      "comment": "煙突中心X mm",
+      "error": null,
+      "expression": "-18",
+      "model": false,
+      "name": "chimney_x",
+      "unit": "mm",
+      "value": -18.0
+    },
+    {
+      "comment": "PIPパドル水車中心X mm",
+      "error": null,
+      "expression": "-48",
+      "model": false,
+      "name": "wheel_x",
+      "unit": "mm",
+      "value": -48.0
+    },
+    {
+      "comment": "高床水車ベイ・スピルウェイ浸水限界高さZ mm",
+      "error": null,
+      "expression": "16.5",
+      "model": false,
+      "name": "wheel_floor_z",
+      "unit": "mm",
+      "value": 16.5
+    },
+    {
+      "comment": "ジェットノズル中心Z mm",
+      "error": null,
+      "expression": "22.0",
+      "model": false,
+      "name": "jet_z",
+      "unit": "mm",
+      "value": 22.0
+    }
+  ],
+  "sketches": [],
+  "timeline": [
+    {
+      "error": null,
+      "id": 1,
+      "ms": 2.6256,
+      "name": "Box1",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 2,
+      "ms": 2.5284999999999997,
+      "name": "Cylinder1",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 3,
+      "ms": 2.0555,
+      "name": "Cylinder2",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 4,
+      "ms": 21.588900000000002,
+      "name": "Combine1",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CombineFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 5,
+      "ms": 1.1525999999999998,
+      "name": "Box2",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 6,
+      "ms": 1.0732000000000002,
+      "name": "Box3",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 7,
+      "ms": 1.8188,
+      "name": "Cylinder3",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 8,
+      "ms": 1.761,
+      "name": "Cylinder4",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 9,
+      "ms": 19.8355,
+      "name": "Combine2",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CombineFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 10,
+      "ms": 7.4438,
+      "name": "Combine3",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CombineFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 11,
+      "ms": 2.0584000000000002,
+      "name": "Cylinder5",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 12,
+      "ms": 19.539,
+      "name": "Combine4",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CombineFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 13,
+      "ms": 1.8558999999999999,
+      "name": "Cylinder6",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 14,
+      "ms": 1.0418999999999998,
+      "name": "Box4",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 15,
+      "ms": 1.0663,
+      "name": "Box5",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 16,
+      "ms": 1.0759999999999998,
+      "name": "Box6",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 17,
+      "ms": 1.2243,
+      "name": "Box7",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 18,
+      "ms": 1.8139,
+      "name": "Cylinder7",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 19,
+      "ms": 1.735,
+      "name": "Cylinder8",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 20,
+      "ms": 100.0983,
+      "name": "Combine5",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CombineFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 21,
+      "ms": 1.2455999999999998,
+      "name": "Box8",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 22,
+      "ms": 1.9042,
+      "name": "Cylinder9",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 23,
+      "ms": 1.2448,
+      "name": "Box9",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 24,
+      "ms": 2.1681999999999997,
+      "name": "Cylinder10",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 25,
+      "ms": 1.1414000000000002,
+      "name": "Box10",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 26,
+      "ms": 2.3924,
+      "name": "Cylinder11",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 27,
+      "ms": 5.859999999999999,
+      "name": "Cone1",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ConeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 28,
+      "ms": 3.3552999999999997,
+      "name": "Cylinder12",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 29,
+      "ms": 2.7811,
+      "name": "Cylinder13",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 30,
+      "ms": 1.9324,
+      "name": "Cylinder14",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 31,
+      "ms": 6.5935999999999995,
+      "name": "Torus1",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "TorusFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 32,
+      "ms": 6.1146,
+      "name": "Torus2",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "TorusFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 33,
+      "ms": 167.4966,
+      "name": "Combine6",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CombineFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 34,
+      "ms": 2.0685000000000002,
+      "name": "Cylinder15",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 35,
+      "ms": 2.3639,
+      "name": "Cone2",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ConeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 36,
+      "ms": 2.5824,
+      "name": "Cylinder16",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 37,
+      "ms": 3.5065,
+      "name": "Cone3",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ConeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 38,
+      "ms": 1.1979,
+      "name": "Box11",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 39,
+      "ms": 1.8586,
+      "name": "Cylinder17",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 40,
+      "ms": 1.9009,
+      "name": "Cylinder18",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 41,
+      "ms": 389.77570000000003,
+      "name": "Combine7",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CombineFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 42,
+      "ms": 2.3186,
+      "name": "Cylinder19",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 43,
+      "ms": 71.81479999999999,
+      "name": "Combine8",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CombineFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 44,
+      "ms": 2.3868,
+      "name": "Cone4",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ConeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 45,
+      "ms": 1.8181,
+      "name": "Cylinder20",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 46,
+      "ms": 2.2058,
+      "name": "Cone5",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ConeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 47,
+      "ms": 2.1695,
+      "name": "Cylinder21",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 48,
+      "ms": 2.6845,
+      "name": "Sphere1",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "SphereFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 49,
+      "ms": 2.0019,
+      "name": "Cylinder22",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 50,
+      "ms": 2.2219,
+      "name": "Cone6",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ConeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 51,
+      "ms": 1.7259,
+      "name": "Cylinder23",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 52,
+      "ms": 0.9358,
+      "name": "Box12",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 53,
+      "ms": 2.1986000000000003,
+      "name": "Cone7",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ConeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 54,
+      "ms": 1.7937999999999998,
+      "name": "Cylinder24",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 55,
+      "ms": 2.1671,
+      "name": "Cone8",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ConeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 56,
+      "ms": 955.7088,
+      "name": "Combine9",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CombineFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 57,
+      "ms": 2.3941000000000003,
+      "name": "Cone9",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ConeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 58,
+      "ms": 1.8466,
+      "name": "Cylinder25",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 59,
+      "ms": 2.095,
+      "name": "Cone10",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ConeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 60,
+      "ms": 1.7006000000000001,
+      "name": "Cylinder26",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 61,
+      "ms": 2.1048,
+      "name": "Cone11",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ConeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 62,
+      "ms": 2.0779,
+      "name": "Cylinder27",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 63,
+      "ms": 2.684,
+      "name": "Cone12",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ConeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 64,
+      "ms": 2.3973000000000004,
+      "name": "Cone13",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ConeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 65,
+      "ms": 2.3392,
+      "name": "Cone14",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ConeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 66,
+      "ms": 1.7029,
+      "name": "Cylinder28",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 67,
+      "ms": 2.1251,
+      "name": "Cone15",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ConeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 68,
+      "ms": 0.9568,
+      "name": "Box13",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 69,
+      "ms": 0.9296000000000001,
+      "name": "Box14",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 70,
+      "ms": 4.9074,
+      "name": "Combine10",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CombineFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 71,
+      "ms": 2.2521,
+      "name": "Cone16",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ConeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 72,
+      "ms": 1.7497,
+      "name": "Cylinder29",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 73,
+      "ms": 2.065,
+      "name": "Cone17",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ConeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 74,
+      "ms": 34.7992,
+      "name": "Combine11",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CombineFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 75,
+      "ms": 92.6854,
+      "name": "Combine12",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CombineFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 76,
+      "ms": 382.0252,
+      "name": "Combine13",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CombineFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 77,
+      "ms": 1.5708,
+      "name": "Box15",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 78,
+      "ms": 1.9096,
+      "name": "Box16",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BoxFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 79,
+      "ms": 6.196,
+      "name": "Combine14",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CombineFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 80,
+      "ms": 2.8758,
+      "name": "Cone18",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ConeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 81,
+      "ms": 2.7332,
+      "name": "Cylinder30",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 82,
+      "ms": 34.0691,
+      "name": "Combine15",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CombineFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 83,
+      "ms": 89.074,
+      "name": "Combine16",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CombineFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 84,
+      "ms": 4.6536,
+      "name": "Cone19",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ConeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 85,
+      "ms": 3.4147000000000003,
+      "name": "Cylinder31",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 86,
+      "ms": 3.0902999999999996,
+      "name": "Cone20",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ConeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 87,
+      "ms": 3.9804999999999997,
+      "name": "Cylinder32",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CylinderFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 88,
+      "ms": 2.8858,
+      "name": "Cone21",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "ConeFeature",
+      "warning": null
+    },
+    {
+      "error": null,
+      "id": 89,
+      "ms": 285.9989,
+      "name": "Combine17",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "CombineFeature",
+      "warning": null
+    }
+  ],
+  "total": {
+    "area_mm2": 64727.36524769463,
+    "edges": 408,
+    "faces": 149,
+    "mass_g": 224.91655164451274,
+    "open_bodies_skipped": 0,
+    "vertices": 270,
+    "volume_mm3": 174353.91600349825
+  }
+}

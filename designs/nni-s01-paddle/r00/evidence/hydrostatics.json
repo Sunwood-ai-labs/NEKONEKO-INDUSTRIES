@@ -1,0 +1,80 @@
+{
+  "method": "3D 26-connected BFS flood-fill over 0.4 mm voxelized 3-body PIP STL",
+  "cad_total_volume_mm3": 174353.92,
+  "stl_total_volume_mm3": 174323.43,
+  "stl_vs_cad_rel_diff": 0.000175,
+  "center_of_mass_mm": [
+    -6.446,
+    0.0,
+    16.548
+  ],
+  "stern_spillway_threshold_z_mm": 16.5,
+  "observed_tub_downflooding_draft_mm": 17.5,
+  "max_displacement_before_tub_flood_mm3": 180995.1,
+  "max_displacement_at_spillway_Z16_5_mm3": 173114.1,
+  "cases": [
+    {
+      "material": "PLA_25pct_infill",
+      "density_g_cm3": 0.5,
+      "mass_g": 87.18,
+      "required_displacement_mm3": 87177.0,
+      "floats_without_tub_flooding": true,
+      "floats_if_completely_submerged": true,
+      "draft_mm": 8.43,
+      "downflood_margin_mm": 9.07,
+      "rim_freeboard_mm": 19.57,
+      "waterplane_area_mm2": 10668.8,
+      "KB_mm": 4.24,
+      "KG_mm": 16.55,
+      "BM_T_mm": 60.23,
+      "GM_T_mm": 47.92,
+      "GM_L_mm": 170.82,
+      "righting_moment_10deg_Nmm": 7.117
+    },
+    {
+      "material": "PLA_50pct_infill",
+      "density_g_cm3": 0.75,
+      "mass_g": 130.77,
+      "required_displacement_mm3": 130765.4,
+      "floats_without_tub_flooding": true,
+      "floats_if_completely_submerged": true,
+      "draft_mm": 12.53,
+      "downflood_margin_mm": 4.97,
+      "rim_freeboard_mm": 15.47,
+      "waterplane_area_mm2": 10668.9,
+      "KB_mm": 6.29,
+      "KG_mm": 16.55,
+      "BM_T_mm": 40.15,
+      "GM_T_mm": 29.89,
+      "GM_L_mm": 111.83,
+      "righting_moment_10deg_Nmm": 6.659
+    },
+    {
+      "material": "PP_solid",
+      "density_g_cm3": 0.9,
+      "mass_g": 156.92,
+      "required_displacement_mm3": 156918.5,
+      "floats_without_tub_flooding": true,
+      "floats_if_completely_submerged": true,
+      "draft_mm": 15.05,
+      "downflood_margin_mm": 2.45,
+      "rim_freeboard_mm": 12.95,
+      "waterplane_area_mm2": 10661.8,
+      "KB_mm": 7.52,
+      "KG_mm": 16.55,
+      "BM_T_mm": 33.46,
+      "GM_T_mm": 24.43,
+      "GM_L_mm": 92.64,
+      "righting_moment_10deg_Nmm": 6.529
+    },
+    {
+      "material": "PLA_100pct_solid",
+      "density_g_cm3": 1.24,
+      "mass_g": 216.2,
+      "required_displacement_mm3": 216198.9,
+      "floats_without_tub_flooding": false,
+      "floats_if_completely_submerged": false,
+      "draft_mm": null
+    }
+  ]
+}

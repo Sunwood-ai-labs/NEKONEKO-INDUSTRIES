@@ -60,8 +60,8 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 6295,
-      "sha256": "85329a779ffaa4992d3b7da5281ff78dad9d1b7e1ead3a111bee3f4a7c49e35e"
+      "bytes": 6485,
+      "sha256": "382b705a208139b2955c3c69ce3ac47b986bb08c498ca9b02a9200c8f25baa92"
     },
     {
       "path": "AGENTS.md",
@@ -75,8 +75,338 @@
     },
     {
       "path": "README.md",
-      "bytes": 17366,
-      "sha256": "9f47a27820d9d7a56f6d5d10c2902c49583e9528e6c44dd8ff82f73f6f111fa8"
+      "bytes": 19492,
+      "sha256": "661c497e133e94d5a25f17564a29af4720c3b3fb725774fdbfa4e7545f20fc0b"
+    },
+    {
+      "path": "designs/nni-s01-paddle/README.md",
+      "bytes": 1167,
+      "sha256": "e4c7360a51292c60e4475ac864a5a4a6a745a718c54917bc464e65de9ff5742a"
+    },
+    {
+      "path": "designs/nni-s01-paddle/identity.json",
+      "bytes": 1184,
+      "sha256": "120d0d5abf42961e2fd8d92afffced2d60b3edc1c0b2d637577939d64ca84913"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/README.md",
+      "bytes": 5411,
+      "sha256": "36ffc5f7959215690a99d2d969c5720f3622ae7fc23bab5ee259a6cf34155357"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/cad/bath_boat.sc",
+      "bytes": 881123,
+      "sha256": "6c2b793577a1db3d105a01459d4c09d4ad06d556ba416dc43d06cf8a3c403644"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/evidence/cfd_summary.json",
+      "bytes": 1080,
+      "sha256": "0918752403a0c29b296e0b67e4e083180da55fa6a916c2ac840cc0d5dd2191ef"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/evidence/eval.json",
+      "bytes": 23873,
+      "sha256": "91b8415dca007ddeb19366abb568b1f04425cc847720978a03e16aff5be3d354"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/evidence/fea_summary.json",
+      "bytes": 2807,
+      "sha256": "4ef5e9b7b85fb0ebac0b60a808b1de213f900a2b1f15a70701780a0dc5faa268"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/evidence/fea_von_mises.png",
+      "bytes": 319680,
+      "sha256": "539f0f03c113fa2b4418468529a2b213420d5bd07c0ff6e51e311de575a4a327"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/evidence/float_sim_plot.png",
+      "bytes": 184471,
+      "sha256": "46eb5b0d4d887e1c4a59e693adc5b836e64831bccf694419388eddf1e1bdf68b"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/evidence/float_sim_summary.json",
+      "bytes": 669,
+      "sha256": "4524f369680e9a0ae70b51d62bfffcf005d5bdcca2e679775743932f929ea2ee"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/evidence/hydrostatics.json",
+      "bytes": 2372,
+      "sha256": "7b8de17697470d74983d014510273f265b20bc6f9f77f9217180ebbd89601cb8"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/evidence/hydrostatics_plot.png",
+      "bytes": 219647,
+      "sha256": "edef7027d24d4115942365cfbcdf5941aa1510657256339b9b695a9fa50014d6"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/evidence/iso.png",
+      "bytes": 767758,
+      "sha256": "a10a45f0bc7140fc26295c2535f3e6b260c279bb7600596486c6c275b7fc0fb2"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/evidence/rear_iso.png",
+      "bytes": 787107,
+      "sha256": "5d425c3f47fae4684a55468b81577a2c5e4d39dd3b433947ce2978d225b92104"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/evidence/section_y0.png",
+      "bytes": 823829,
+      "sha256": "d8dab2656183f973d7bbf8ac3375e59bd38022b0fb84848b98b6bef8d2f7d8da"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/evidence/slicer_a1m_layers.png",
+      "bytes": 802261,
+      "sha256": "08d5244f23334590c37f190343c4ceecc852f75d66d419b9c664369d35c7af6f"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/evidence/support-preflight.json",
+      "bytes": 1138,
+      "sha256": "b15054500a9a9cdfe881f01a055dbee773b63b68b239092fb0cb89aef42c4b8e"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/exports/bath_boat.step",
+      "bytes": 580992,
+      "sha256": "f2d711b5f57e4d8ecd51d6d5a5a17b11c47d505bf3d00b847700a02647e71808"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/exports/bath_boat.stl",
+      "bytes": 4393684,
+      "sha256": "aad39eac87ba06c55dc516bfa14806ccf80115594c2770ea2ad09c2dc5dd9512"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/exports/bath_boat_pip.3mf",
+      "bytes": 1257255,
+      "sha256": "8eb2b03d7c0f01674492e93bc166d3690a2ab18dae07d8274ce0ca37eccdd94f"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/manifest.csv",
+      "bytes": 2972,
+      "sha256": "7ac159ec0bcc9521fa4c97f0f66d5d0f3f43192e2deabc120f173228a963b5b9"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/print/bath_boat_a1mini_zband.gcode.3mf",
+      "bytes": 4635142,
+      "sha256": "4fb779613c27c272ff239f30f3c29b07ec7a0630452ef4d6598be08ed352efb2"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/print/result.json",
+      "bytes": 3353,
+      "sha256": "ab224393176aaa3483ebde079670ec71a3a8ede48a31a0efe27f57eebf0c5ac8"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/print/slicer_pattern4_recipe.json",
+      "bytes": 1106,
+      "sha256": "0b80450e42b132beb8916f2ca0055f9178a1253ef8d2e0bce2fb7ced6880268d"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/print/slicer_summary.json",
+      "bytes": 3736,
+      "sha256": "fb5f7ba4b95017c37a40a08ab5ab2e7abae8b0b333ec19719be01a09348805cf"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/source/bath_boat.json",
+      "bytes": 20760,
+      "sha256": "f879abee109ccd3559bc069a75c3ec323b8b44986447acac61d6d4fb0331df27"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/source/build_and_print_a1mini.py",
+      "bytes": 15124,
+      "sha256": "7e6c85c9cefb4752a68e550b5f1828c949999dd5b4ceafb3e6be50432c301961"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/source/run_cfd.py",
+      "bytes": 18241,
+      "sha256": "a3573b87d22b27de7073517ecd0f0ec55cb372c838eed8f5a8889fdd850f9e1d"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/source/run_fea.py",
+      "bytes": 10112,
+      "sha256": "08db85c818bd5c1d4eeb4258af65a1af2a70164614eb74edc76a2b99e16b8e93"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/source/run_float_sim.py",
+      "bytes": 15733,
+      "sha256": "8473aa374549ae0a17de69179762c7c624d468f3725a7a04f25d9987d2a52af4"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/source/slice_a1_mini.py",
+      "bytes": 76757,
+      "sha256": "bc5772e5c68f47dbcb0b027350dc3ccd88bc55f7644f8b5a81f0e662681386fe"
+    },
+    {
+      "path": "designs/nni-s01-paddle/r00/source/verify_hydrostatics.py",
+      "bytes": 16774,
+      "sha256": "13abdcb96109d147267ae3443e66d89839e3f1f12831af81d790e90d88ef9556"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/README.md",
+      "bytes": 1136,
+      "sha256": "799e7f156f70b6615f512cfe6ab2430c6ad126e822f804c2e4db1579e8d63f40"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/identity.json",
+      "bytes": 1523,
+      "sha256": "7bbc5504f0723b1e0a87ad6842193a3e6a24d99affc55909a046615699c5e1b6"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/README.md",
+      "bytes": 6954,
+      "sha256": "1c25a80023876d0146b91c1364198642967e5fae613e0c0a6a3c0d646b2b12b6"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/cad/bath_boat_mk2.sc",
+      "bytes": 2274608,
+      "sha256": "ca3db122e1f697c7556a9b73a562f3dea17899e5c43fc80e3c071b01e0bcba91"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/evidence/eval.json",
+      "bytes": 4828,
+      "sha256": "8e2fea83c731c04bb30e1b30fb9aaf362fed592ea8e981450f32f6645d7b42a1"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/evidence/fea_summary.json",
+      "bytes": 2806,
+      "sha256": "c8559dc36fa47b0e47e5c05ec4344ee0777710ac2ffd9e1ce24de34e7280f0bc"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/evidence/fea_von_mises.png",
+      "bytes": 290221,
+      "sha256": "616a1eade07fed7c6bfbd5bd3e97a699ba379858f7706d48db3fb643682c229e"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/evidence/float_sim_plot.png",
+      "bytes": 182048,
+      "sha256": "8651b7f1578005fe20eaedc5ab4581928d5d4821090557ded89226a9509d9f37"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/evidence/float_sim_summary.json",
+      "bytes": 669,
+      "sha256": "60fb09104e536a1210899bd8561a0ccbc4367b0ab18a3e577a630d1eec134bb8"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/evidence/hydrostatics.json",
+      "bytes": 2100,
+      "sha256": "c1f777fe1639b8183ea3104872f01afdaf94265cb81a7f689e175a886fed5e77"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/evidence/hydrostatics_plot.png",
+      "bytes": 210953,
+      "sha256": "18994e794b20e48a0fba42e23dacc61444997b2e9b1851893dd3eda1781e713b"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/evidence/marine_cfd_suite_summary.json",
+      "bytes": 660,
+      "sha256": "3ea7480614f49b338ece811376c2c6f2316e41aa4df3d73d84ee6e7575299424"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/evidence/mk2_ams_3color_compare.png",
+      "bytes": 224710,
+      "sha256": "6bb22e95dc89f78e5980b4e03664e6e3c129fc353edc1d8265e1be3512caa4d1"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/evidence/mk2_bottom_codename.png",
+      "bytes": 71008,
+      "sha256": "947758aa0478fd781a823b6b196815ce8dcde4c5b596457828d0aefe95a62239"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/evidence/mk2_iso.png",
+      "bytes": 724682,
+      "sha256": "43cadd73328fd4d5c4d0e5c5b1e4c98a6b9c3c022500fbbbdba2252a6d9870bf"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/evidence/mk2_pip_gcode_audit.png",
+      "bytes": 790804,
+      "sha256": "c34c13fc315c190ebc1c9900f76994824879bd26879fd59e1d9e543d20572f8c"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/evidence/mk2_rear_iso.png",
+      "bytes": 816243,
+      "sha256": "ff4ab3f17a64bc7419d4511396819c7e48d8f72e10c66e63a36a7014df8345f9"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/evidence/mk2_section_y0.png",
+      "bytes": 760935,
+      "sha256": "425393eb954c1f7a8956aad1b7b20eabf6aabc8612c0290e43335301057fcb59"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/evidence/mk2_slicer_layers.png",
+      "bytes": 909612,
+      "sha256": "74aa066e4ccecd33c8b3e1fb9f53120315c82e813187ab6b82a743406a76b84a"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/evidence/support-preflight.json",
+      "bytes": 1141,
+      "sha256": "2196788640110e9fa00724c78f20a4e1da52230f7624ddd70de396ff7766d49d"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/exports/bath_boat_mk2.step",
+      "bytes": 2197928,
+      "sha256": "9c898e4b1f14b769cb2c6030828b180f93b6c57cfe6942acbe02744ee34859d1"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/exports/bath_boat_mk2.stl",
+      "bytes": 5478384,
+      "sha256": "d0e01583caca52693ff28034cc9ff75bfcb40ef0c8553085ff1b24216e87c062"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/exports/bath_boat_mk2_ams3color_A.3mf",
+      "bytes": 1576976,
+      "sha256": "e01e91aa8e6f5daa58466a878cee18d491058953a8df1e5742a1077794708c07"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/exports/bath_boat_mk2_ams3color_B.3mf",
+      "bytes": 1582025,
+      "sha256": "a6b1027566d0ca73261ca89b8fafc3653b2c1ee6976ee92787141f4fd4da9796"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/manifest.csv",
+      "bytes": 3284,
+      "sha256": "4b4699512b81493d850bc2c41d431b2ef988697aa35bdf5d962e7ac18ab6a0b6"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/print/hrx02_mk2_patternB_a1mini.gcode.3mf",
+      "bytes": 7179217,
+      "sha256": "134ad121452123d234bd654af87333dbb734938745fdc653c94845f162444e76"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/source/audit_pip_gcode.py",
+      "bytes": 12921,
+      "sha256": "6b53b12248ebc79a1dbca3414c524063943a421acfc3147fec80cf2429db0a20"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/source/bath_boat_mk2.json",
+      "bytes": 52272,
+      "sha256": "6a413fcbda2f0147a79b74cea36add1830ed49ba415dfddb2635ef4bca8ee6cc"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/source/build_mk2_b_a1mini.py",
+      "bytes": 14773,
+      "sha256": "fb6afbe2086a3bdabccb8279f37dc362c2b63b19966ef1ebe0a9225f8bb80c6f"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/source/run_fea.py",
+      "bytes": 10306,
+      "sha256": "a52881cb098c7b789d70b5abe902a5e7cc8a29986b0e61f81291fe66b36fe9d8"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/source/run_float_sim.py",
+      "bytes": 16071,
+      "sha256": "27935761f0d39c0edbab80b3e264150032d2dcaa1b21b90b68677e1c8ff6d58e"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/source/run_marine_suite.py",
+      "bytes": 10451,
+      "sha256": "39d49328c43b9047e65c2a579666854568fbb4747b563eb2b492ddd9b3047c70"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/source/slice_mk2_a1_mini.py",
+      "bytes": 11515,
+      "sha256": "90f0f0c79168dc7cf483c5e8a8172faab094dcec49834916959428168c11428c"
+    },
+    {
+      "path": "designs/nni-s02-vanguard/r00/source/verify_hydrostatics.py",
+      "bytes": 17226,
+      "sha256": "026182714b7bf25fefb2f6b97116294f2705038b8d66f75d3a5a2602659ed096"
     },
     {
       "path": "designs/school-bus-v01/build_bus.py",
@@ -675,8 +1005,8 @@
     },
     {
       "path": "docs/README.md",
-      "bytes": 1585,
-      "sha256": "5df3c4e1192447aaef034a32b35e0078f8362a9ffd9f8ea3e7a53e6217f2419e"
+      "bytes": 1769,
+      "sha256": "714dc7204c8996e7a647586d65facc61d5054df5eb46540f39903beb636668fe"
     },
     {
       "path": "docs/brand/README.md",
@@ -1697,6 +2027,11 @@
       "path": "docs/reproduce.md",
       "bytes": 6133,
       "sha256": "ce3b4d08e00ccf9b1d9e364f5db19ac42b127ae551bd7888f7d197946bfa3196"
+    },
+    {
+      "path": "docs/shipbuilding-division.md",
+      "bytes": 5950,
+      "sha256": "703a132d01fbb8dffb8a8b51c05f0cf4503b669fd8e56d2af16c5e1a22488167"
     },
     {
       "path": "docs/バスの版一覧.md",

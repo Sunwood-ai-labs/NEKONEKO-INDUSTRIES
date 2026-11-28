@@ -1,0 +1,29 @@
+﻿{
+  "status": "PASS_FILE_ONLY",
+  "input": "bath_boat_a1mini_zband.gcode.3mf",
+  "sha256": "4fb779613c27c272ff239f30f3c29b07ec7a0630452ef4d6598be08ed352efb2",
+  "slice_support_used": false,
+  "positive_support_extrusion_moves": 0,
+  "positive_support_interface_extrusion_moves": 0,
+  "positive_object_feature_extrusion_moves": 243481,
+  "support_interface_tools_by_logical_material": {},
+  "support_interface_raw_gcode_tools": {},
+  "t1000_interface_moves_resolved_from_completed_material_selection": 0,
+  "object_feature_tools_by_logical_material": {
+    "0": 187593,
+    "1": 40177,
+    "2": 15699,
+    "unresolved": 12
+  },
+  "unresolved_material_feature_moves": 12,
+  "unknown_feature_extrusion_moves": 0,
+  "toolchange_anomalies": [],
+  "support_interface_filament_selector": "0",
+  "contact_audit": null,
+  "issues": [],
+  "scope": [
+    "Reads only the supplied sliced 3MF metadata and embedded G-code.",
+    "Does not verify the physical spool, current AMS mapping, or physical support removal.",
+    "PASS_FILE_ONLY is a file preflight result, not approval to repeat the whole model print."
+  ]
+}
